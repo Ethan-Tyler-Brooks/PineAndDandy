@@ -1,304 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="robots" content="noindex, nofollow">
-<title>The O.G. Welcome Guide | Pine & Dandy</title>
-<meta name="description" content="Guest welcome guide for The O.G. — amenities, house rules, hot tub and sauna instructions, directions, and local tips.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Hanken+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><title>The O.G. Welcome Guide | Pine &amp; Dandy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Wi-Fi, check in, house rules, hot tub rules and our favorite local spots, all in one spot.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Your The O.G. Welcome Guide"><meta property="og:description" content="Wi-Fi, check in, house rules, hot tub rules and our favorite local spots, all in one spot."><meta property="og:url" content="https://www.thepineanddandy.com/og-welcome-guide.html"><meta property="og:image" content="https://www.thepineanddandy.com/og-the-og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps:wght@900&amp;family=Sacramento&amp;family=Zilla+Slab:wght@400;500;600;700&amp;display=swap">
 <style>
-  :root{
-    --pine:#2f4733;--pine-deep:#1d2c20;--pine-mid:#3a5a40;
-    --cream:#f4ead4;--cream-soft:#e9dcc0;--paper:#f7f0e1;--paper-dim:#efe6d2;
-    --rust:#b8501f;--rust-deep:#90310f;--amber:#d99a2b;--gold:#c9882a;
-    --lake:#5b8a82;--lake-deep:#37635b;--lake-light:#a9d8cd;--ink:#241c12;--ink-soft:#5e503c;
-    --line:rgba(36,28,18,.14);--shadow:0 30px 70px -30px rgba(29,44,32,.5);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  h1,h2,h3,h4,.disp{font-family:"Fraunces",Georgia,serif;font-optical-sizing:auto;line-height:.98;letter-spacing:-.015em}
-  ::selection{background:var(--rust);color:var(--cream)}
-  a{color:inherit;text-decoration:none}
-  .eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1500px;margin:0 auto;padding:0 40px}
-  @media(max-width:600px){.wrap{padding:0 22px}}
-
-  header{position:fixed;top:0;left:0;right:0;z-index:100;background:linear-gradient(180deg,rgba(29,44,32,.82) 0%,rgba(29,44,32,.45) 60%,rgba(29,44,32,0) 100%)}
-  .nav .brand,.nav ul a,.nav .tag{text-shadow:0 1px 10px rgba(0,0,0,.45)}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:26px 40px;max-width:1500px;margin:0 auto}
-  .nav .brand{font-family:"Fraunces";font-weight:900;font-size:1.15rem;color:#fff;letter-spacing:.02em;display:flex;align-items:center;gap:.5em}
-  .nav .brand i{font-style:italic;font-weight:400}
-  .nav ul{display:flex;gap:34px;list-style:none}
-  .nav ul a{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.9;transition:opacity .25s}
-  .nav ul a:hover{opacity:.55}
-  .nav .tag{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.9}
-  @media(max-width:880px){.nav ul,.nav .tag{display:none}.nav{padding:20px 22px}}
-
-  .marq{background:var(--pine-deep);color:var(--cream);padding:16px 0;overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(244,234,212,.12)}
-  .marq div{display:inline-block;animation:scroll 32s linear infinite}
-  .marq span{font-family:"Fraunces";font-style:italic;font-size:1.05rem;margin:0 .8em;opacity:.85}
-  .marq b{color:var(--amber);font-style:normal;font-weight:400;margin:0 .8em}
-  @keyframes scroll{to{transform:translateX(-50%)}}
-
-  .lead-row{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;padding:110px 0 70px}
-  .lead-row .num{font-family:"Fraunces";font-size:1rem;font-weight:600;color:var(--rust);padding-top:.7em;font-variant-numeric:tabular-nums}
-  .lead-row h2{font-size:clamp(2.4rem,6vw,5rem);font-weight:300;max-width:16ch}
-  .lead-row h2 em{font-style:italic;color:var(--rust)}
-  @media(max-width:700px){.lead-row{grid-template-columns:1fr;gap:10px;padding:64px 0 38px}}
-
-  .end{background:var(--rust);color:var(--cream);text-align:center;padding:120px 0;position:relative;overflow:hidden}
-  .end svg{position:absolute;bottom:0;left:0;width:100%;opacity:.14}
-  .end .eyebrow{color:rgba(244,234,212,.8)}
-  .end h2{font-size:clamp(2.6rem,7vw,6rem);font-weight:300;margin:18px 0 6px;position:relative;z-index:2}
-  .end h2 em{font-style:italic}
-  .end p{max-width:42ch;margin:14px auto 36px;position:relative;z-index:2;opacity:.92;font-size:1.08rem}
-  .end .btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
-  .end a{padding:17px 34px;border-radius:40px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;transition:.3s}
-  .end .p1{background:var(--cream);color:var(--rust)}
-  .end .p1:hover{background:var(--pine-deep);color:var(--cream)}
-  .end .p2{border:1.5px solid var(--cream);color:var(--cream)}
-  .end .p2:hover{background:var(--cream);color:var(--rust)}
-
-  footer{background:var(--pine-deep);color:var(--cream-soft);padding:80px 0 34px}
-  .foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:46px;padding-bottom:50px}
-  .foot .lg{font-family:"Fraunces";font-weight:900;font-size:2rem;color:var(--cream)}
-  .foot .lg i{font-weight:400;font-style:italic}
-  .foot p{font-size:.92rem;opacity:.8;max-width:34ch;margin-top:12px}
-  .foot h5{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
-  .foot a{display:block;font-size:.92rem;margin-bottom:10px;opacity:.85;transition:.25s}
-  .foot a:hover{opacity:1;color:var(--amber)}
-  .foot-base{border-top:1px solid rgba(244,234,212,.16);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem;opacity:.6;letter-spacing:.04em}
-  @media(max-width:760px){.foot{grid-template-columns:1fr;gap:32px}}
-
-  .rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
-  .rv.in{opacity:1;transform:none}
-
-  /* page accent: pine + gold */
-  .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--pine-deep)}
-  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);animation:heroIn 1.8s cubic-bezier(.16,1,.3,1) .1s forwards}
-  @keyframes heroIn{to{opacity:1;transform:scale(1)}}
-  .hero::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(29,44,32,.5) 0%,rgba(29,44,32,.1) 35%,rgba(29,44,32,.85) 100%)}
-  .hero-in{position:absolute;inset:0;z-index:3;max-width:1500px;margin:0 auto;padding:0 40px 7vh;display:flex;flex-direction:column;justify-content:flex-end;color:var(--cream)}
-  .back{display:inline-flex;gap:8px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;opacity:.85;margin-bottom:20px;transition:.25s}
-  .back:hover{gap:13px;color:var(--amber)}
-  .hero .lake{font-size:.78rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--amber)}
-  .hero h1{font-size:clamp(3.4rem,12vw,9rem);font-weight:300;margin:.06em 0 .1em;opacity:0;animation:up 1s cubic-bezier(.16,1,.3,1) .5s forwards}
-  .hero h1 em{font-style:italic;font-weight:500}
-  @keyframes up{to{opacity:1;transform:none}}
-  .hero .meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;opacity:0;animation:up 1s cubic-bezier(.16,1,.3,1) .75s forwards}
-  .hero .meta .r{display:inline-flex;gap:7px;font-weight:700}
-  .hero .meta .r b{color:var(--amber)}
-  .hero .meta .d{opacity:.45}
-  .hero .cta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:up 1s cubic-bezier(.16,1,.3,1) .95s forwards}
-  .bn{display:inline-flex;align-items:center;gap:.5em;padding:15px 28px;border-radius:40px;font-weight:700;letter-spacing:.1em;font-size:.76rem;text-transform:uppercase;transition:.3s;cursor:pointer}
-  .bn.solid{background:var(--cream);color:var(--pine-deep)}
-  .bn.solid:hover{background:var(--amber)}
-  .bn.ghost{border:1.5px solid var(--cream);color:var(--cream)}
-  .bn.ghost:hover{background:var(--cream);color:var(--pine-deep)}
-
-  .stats{background:var(--pine);color:var(--cream)}
-  .stats .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:18px;padding:30px 40px}
-  .stats .s{text-align:center}
-  .stats .s b{font-family:"Fraunces";display:block;font-size:2rem;font-weight:400;color:var(--amber);line-height:1}
-  .stats .s span{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;opacity:.8}
-
-  .story{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:100px 0}
-  .story p{font-size:1.1rem;color:var(--ink-soft);margin-bottom:18px}
-  .story p strong{color:var(--ink)}
-  .story .ph{aspect-ratio:4/5;border-radius:220px 220px 8px 8px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--cream)}
-  .story .ph img{width:100%;height:100%;object-fit:cover}
-  @media(max-width:820px){.story{grid-template-columns:1fr;gap:34px;padding:64px 0}}
-
-  .gal{background:var(--cream)}
-  .gal-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px}
-  .gal figure{overflow:hidden;border-radius:6px;cursor:pointer}
-  .gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.16,1,.3,1)}
-  .gal figure:hover img{transform:scale(1.06)}
-  .gal .a{grid-column:span 4;grid-row:span 2}.gal .b{grid-column:span 2}
-  .gal .c{grid-column:span 2}.gal .d{grid-column:span 2}.gal .e{grid-column:span 2}.gal .f{grid-column:span 2}.gal .g{grid-column:span 2}.gal .h{grid-column:span 2}.gal .i{grid-column:span 2}
-  @media(max-width:760px){.gal-grid{grid-template-columns:repeat(2,1fr)}.gal .a,.gal .b,.gal .c,.gal .d,.gal .e,.gal .f,.gal .g,.gal .h,.gal .i{grid-column:span 1;grid-row:span 1}}
-
-  .sleep-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-  .room{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:.35s}
-  .room:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-  .room .ph{aspect-ratio:4/3;overflow:hidden;background:var(--pine-mid)}
-  .room .ph img{width:100%;height:100%;object-fit:cover}
-  .room .c{padding:16px 18px}
-  .room h4{font-family:"Fraunces";font-size:1.1rem;font-weight:500;color:var(--pine)}
-  .room p{font-size:.85rem;color:var(--ink-soft)}
-  @media(max-width:820px){.sleep-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.sleep-grid{grid-template-columns:1fr}}
-
-  .amen{background:var(--pine);color:var(--cream)}
-  .amen .lead-row h2{color:var(--cream)}.amen .lead-row .num{color:var(--amber)}
-  .amen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(244,234,212,.16)}
-  .amen-grid div{padding:22px 22px 26px;border-bottom:1px solid rgba(244,234,212,.16);border-right:1px solid rgba(244,234,212,.16)}
-  .amen-grid div:nth-child(3n){border-right:none}
-  .amen-grid h4{font-size:1.05rem;font-weight:400;margin-bottom:5px}
-  .amen-grid p{font-size:.84rem;opacity:.72}
-  @media(max-width:820px){.amen-grid{grid-template-columns:1fr 1fr}.amen-grid div:nth-child(3n){border-right:1px solid rgba(244,234,212,.16)}.amen-grid div:nth-child(2n){border-right:none}}
-  @media(max-width:520px){.amen-grid{grid-template-columns:1fr}.amen-grid div{border-right:none!important}}
-
-  .lake{position:relative;color:var(--cream);background:linear-gradient(135deg,var(--lake-deep),var(--pine))}
-  .lake-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center;padding:100px 0}
-  .lake h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:300;margin:14px 0 18px;color:var(--cream)}
-  .lake h2 em{font-style:italic;color:var(--amber)}
-  .lake p{color:var(--cream-soft);font-size:1.06rem;margin-bottom:14px}
-  .lake .pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
-  .lake .pills span{border:1px solid rgba(244,234,212,.3);padding:7px 14px;border-radius:30px;font-size:.74rem;font-weight:600}
-  .lake .ph{aspect-ratio:1;border-radius:10px;overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(244,234,212,.22)}
-  .lake .ph img{width:100%;height:100%;object-fit:cover}
-  @media(max-width:820px){.lake-grid{grid-template-columns:1fr;gap:32px;padding:64px 0}}
-
-  .know-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .know{border-left:3px solid var(--gold);padding:4px 0 4px 18px}
-  .know h4{font-family:"Fraunces";font-size:1.05rem;color:var(--pine);margin-bottom:5px;font-weight:500}
-  .know p{font-size:.9rem;color:var(--ink-soft)}
-  @media(max-width:820px){.know-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.know-grid{grid-template-columns:1fr}}
-
-  .booking{background:var(--paper-dim)}
-  .booking .inner{padding:90px 0}
-  .booking .head{text-align:center;max-width:560px;margin:0 auto 36px}
-  .booking .head .eyebrow{color:var(--rust)}
-  .booking .head h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:300;color:var(--pine);margin-top:12px}
-  .booking .frame{background:var(--cream);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);max-width:1100px;margin:0 auto}
-  .booking iframe{display:block;width:100%;border:0}
-</style>
-<style>
-  .gv{padding:120px 0 0}
-  .gv .head{max-width:760px;margin:0 auto 30px;text-align:center}
-  .gv .eyebrow{color:var(--rust)}
-  .gv h1{font-family:"Fraunces",Georgia,serif;font-weight:300;font-size:clamp(2.1rem,5vw,3.3rem);color:var(--pine);margin:12px 0 14px;letter-spacing:-.015em;line-height:1.02}
-  .gv h1 em{font-style:italic;color:var(--rust)}
-  .gv .head p{color:var(--ink-soft);font-size:1.02rem;max-width:60ch;margin:0 auto}
-  .gv .actions{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin:24px 0 8px}
-  .gv .bn{display:inline-block;padding:14px 26px;border-radius:44px;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:.25s}
-  .gv .solid{background:var(--rust);color:#fff}.gv .solid:hover{background:var(--rust-deep)}
-  .gv .ghost{border:1.5px solid var(--pine);color:var(--pine)}.gv .ghost:hover{background:var(--pine);color:var(--cream)}
-  .gv .frame{max-width:920px;margin:26px auto 0;background:var(--pine-deep);border-radius:16px 16px 0 0;padding:14px;box-shadow:var(--shadow)}
-  .gv iframe{display:block;width:100%;height:88vh;min-height:560px;border:0;border-radius:8px;background:#fff}
-  .gv .fallback{max-width:920px;margin:0 auto;background:var(--paper-dim);border:1px solid var(--line);border-top:none;border-radius:0 0 16px 16px;padding:16px 22px;font-size:.88rem;color:var(--ink-soft);text-align:center}
-  .gv .fallback a{color:var(--rust);text-decoration:underline}
-  .gv .spacer{height:70px}
-</style>
-
-<style>
-  /* --- mobile menu --- */
-  .burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:11px;margin:-11px -11px -11px 0}
-  .burger span{display:block;height:2px;width:100%;background:#fff;border-radius:2px}
-  @media(max-width:880px){.burger{display:flex}}
-  .mobile-menu{position:fixed;inset:0;z-index:1400;background:var(--pine-deep);color:var(--cream);display:flex;flex-direction:column;padding:24px 26px 40px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .32s ease,transform .32s ease,visibility .32s;overflow-y:auto;mix-blend-mode:normal;-webkit-overflow-scrolling:touch}
-  .mobile-menu.open{opacity:1;visibility:visible;transform:none}
-  .mm-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
-  .mm-brand{font-family:"Fraunces",Georgia,serif;font-weight:900;font-size:1.12rem;color:var(--cream);letter-spacing:.02em}
-  .mm-brand i{font-style:italic;font-weight:400}
-  .mm-close{background:none;border:0;cursor:pointer;width:44px;height:44px;padding:0;position:relative;margin:-6px -8px 0 0}
-  .mm-close::before,.mm-close::after{content:"";position:absolute;left:10px;right:10px;top:50%;height:2px;background:var(--cream);border-radius:2px}
-  .mm-close::before{transform:rotate(45deg)}.mm-close::after{transform:rotate(-45deg)}
-  .mm-links{display:flex;flex-direction:column;flex:1 0 auto}
-  .mm-links a{font-family:"Fraunces",Georgia,serif;font-weight:300;font-size:clamp(1.65rem,7.5vw,2.3rem);color:var(--cream);padding:14px 0;border-bottom:1px solid rgba(244,234,212,.14);letter-spacing:-.01em;display:flex;align-items:center;justify-content:space-between;gap:14px;transition:color .2s}
-  .mm-links a .ar{font-size:.92rem;opacity:.45;font-family:"Hanken Grotesk",sans-serif}
-  .mm-links a:hover,.mm-links a:active{color:var(--amber)}
-  .mm-links a.shop{color:var(--amber)}
-  .mm-foot{margin-top:26px}
-  .mm-foot .lab{display:block;font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
-  .mm-foot a{display:block;color:var(--cream-soft);font-size:1rem;margin-bottom:8px;opacity:.9}
-  .mm-foot a:hover{opacity:1;color:var(--amber)}
-  .mm-tag{display:block;margin-top:18px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;opacity:.5}
-</style>
-</head>
-<body>
-<header><nav class="nav">
-    <a class="brand" href="/index.html">PINE <i>&amp;</i> DANDY</a>
-    <ul>
-      <li><a href="/the-og.html">The O.G.</a></li>
-      <li><a href="/the-grandy-dandy.html">The Grandy Dandy</a></li>
-      <li><a href="/index.html#included">Every Stay</a></li>
-      <li><a href="/area-guide.html">Area Guide</a></li>
-      <li><a href="/journal/">Journal</a></li>
-      <li><a href="https://pine-and-dandy.printful.me/" target="_blank" rel="noopener">Shop</a></li>
-    </ul>
-    <span class="tag">Eagle River · WI</span>
-    <button class="burger" data-menu-open aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
-</nav></header>
-<nav id="mobileMenu" class="mobile-menu" aria-label="Mobile navigation">
-  <div class="mm-top">
-    <span class="mm-brand">PINE <i>&amp;</i> DANDY</span>
-    <button class="mm-close" data-menu-close aria-label="Close menu"></button>
-  </div>
-  <div class="mm-links">
-    <a href="/the-og.html">The O.G.<span class="ar">→</span></a>
-    <a href="/the-grandy-dandy.html">The Grandy Dandy<span class="ar">→</span></a>
-    <a href="/index.html#included">Every Stay<span class="ar">→</span></a>
-    <a href="/area-guide.html">Area Guide<span class="ar">→</span></a>
-    <a href="/journal/">Journal<span class="ar">→</span></a>
-    <a href="/dining.html">Where to Eat<span class="ar">→</span></a>
-    <a href="/fishing.html">Fishing<span class="ar">→</span></a>
-    <a class="shop" href="https://pine-and-dandy.printful.me/" target="_blank" rel="noopener">Shop the Merch<span class="ar">↗</span></a>
-  </div>
-  <div class="mm-foot">
-    <span class="lab">Say Hello</span>
-    <a href="tel:7155447987">(715) 544-7987</a>
-    <a href="mailto:hello@thepineanddandy.com">hello@thepineanddandy.com</a>
-    <a href="https://www.instagram.com/pineanddandycabins" target="_blank" rel="noopener">@pineanddandycabins</a>
-    <span class="mm-tag">Eagle River · WI</span>
-  </div>
-</nav>
-
-<main class="gv wrap">
-  <div class="head">
-    <p class="eyebrow">Guest Welcome Guide</p>
-    <h1>The O.G. <em>Welcome Guide</em></h1>
-    <p>Welcome to our cabin on Lake Arbutus. Everything for your stay &mdash; what's provided, house rules, hot tub &amp; sauna instructions, directions, and our favorite local spots.</p>
-    <div class="actions">
-      <a class="bn solid" href="/guides/og-welcome-guide.pdf" target="_blank" rel="noopener">Open / download the full guide ↗</a>
-      <a class="bn ghost" href="/the-og.html">Back to The O.G.</a>
-    </div>
-  </div>
-  <div class="frame">
-    <iframe src="/guides/og-welcome-guide.pdf#view=FitH" title="The O.G. welcome guide"></iframe>
-  </div>
-  <div class="fallback">Trouble viewing on mobile? <a href="/guides/og-welcome-guide.pdf" target="_blank" rel="noopener">Tap here to open the guide in full</a>.</div>
-  <div class="spacer"></div>
-</main>
-<footer><div class="wrap">
-    <div class="foot">
-      <div><div class="lg">Pine <i>&amp;</i> Dandy</div>
-        <p>Two cozy lakefront cabins in the heart of Wisconsin's Northwoods. Retro charm, modern comfort, lake out the door.</p></div>
-      <div><h5>Visit</h5>
-        <a href="/the-og.html">The O.G. · Lake Arbutus</a>
-        <a href="/the-grandy-dandy.html">The Grandy Dandy · Sugar Camp</a>
-        <a href="/area-guide.html">Eagle River Area Guide</a>
-        <a href="/journal/">The Northwoods Journal</a>
-        <a href="/dining.html">Where to Eat</a>
-        <a href="/fishing.html">Fishing the Lakes</a></div>
-      <div><h5>Say Hello</h5>
-        <a href="mailto:hello@thepineanddandy.com">hello@thepineanddandy.com</a>
-        <a href="tel:7155447987">(715) 544-7987</a>
-        <a href="https://www.instagram.com/pineanddandycabins" target="_blank" rel="noopener">@pineanddandycabins</a>
-        <a href="/texts.html">Text-list deals</a></div>
-    </div>
-    <div class="foot-base"><span>© 2026 Pine &amp; Dandy LLC · Eagle River, Wisconsin</span><span><a href="/privacy.html">Privacy</a> · <a href="/sms-terms.html">SMS Terms</a> · Made with pine needles &amp; lake breeze</span></div>
-  </div></footer>
-<script>
-(function(){
-  var b=document.querySelector('[data-menu-open]'),m=document.getElementById('mobileMenu');
-  if(!b||!m)return;
-  function set(o){m.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';b.setAttribute('aria-expanded',o?'true':'false');}
-  b.addEventListener('click',function(){set(true);});
-  m.addEventListener('click',function(e){if(e.target.closest('a,[data-menu-close]'))set(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
-})();
-</script>
-</body>
-</html>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#e7e3d8;color:#2b3329;font-family: 'Zilla Slab', Rockwell, Georgia, serif;font-size:18px;line-height:1.5;overflow-x:clip}
+img{display:block;width:100%}a{color:#2f4a2b}h2,h3{overflow-wrap:break-word}
+a:focus-visible{outline:3px solid #f6bd52;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#48693e;color:#fff;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.split>img{object-position:var(--p)}.txt [style*="nowrap"]{flex:none}.mi,.fv{font-size:16px;opacity:.85;white-space:nowrap}.fv{border:1px solid;padding:0 6px;margin-left:4px;font-size:14px}.pk{columns:2;column-gap:28px;text-align:left}</style><style>.top{position:relative}.top>img{height:min(62vh,560px);object-fit:cover;clip-path:polygon(0 0,100% 0,100% 100%,0 88%)}
+.intro{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px;align-items:start;padding-bottom:56px}
+.brand{margin-top:-120px;position:relative;background:#48693e;padding:34px 40px}.brand img{width:220px;max-width:100%;margin:0 auto}
+.intro .say{font-family: Sacramento, 'Segoe Script', cursive;font-size:46px;line-height:1;text-align:center;color:#2f4a2b;-webkit-text-stroke:.7px #2f4a2b;margin:24px 0}
+nav{position:sticky;top:0;z-index:5;background:#2f4a2b}nav div{display:flex;overflow-x:auto;max-width:1080px;margin:0 auto;padding:0 12px;scrollbar-width:none}nav a{flex:none;color:#fff;text-decoration:none;font-weight:500;padding:14px 13px;font-size:17px}nav a:hover{text-decoration:underline}
+@media(max-width:760px){.top>img{height:44vh}.intro{grid-template-columns:minmax(0,1fr);gap:20px}.brand{width:216px;margin:-110px auto 0;padding:22px 26px}.intro .say{margin:20px 0}}</style><style>.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#48693e;color:#fff}.split>img{height:100%;max-height:none;object-fit:cover;position:relative}.flip>img{order:2}.flip{grid-template-columns:minmax(0,3fr) minmax(0,2fr);background:#2f4a2b}
+.txt{padding:56px 48px 60px;max-width:640px}.flip .txt{justify-self:end;width:100%}.split a{color:#fff}.tel{display:inline-block;padding:4px 0;text-underline-offset:3px}
+.sand{padding-bottom:60px}.slant{height:46vh;object-fit:cover;object-position:50% 60%;clip-path:polygon(0 0,100% 0,100% 100%,0 88%)}.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-top:32px}.card{background:#48693e;color:#fff;padding:28px 28px 32px}
+@media(max-width:760px){.split,.flip{grid-template-columns:minmax(0,1fr)}.split>img{order:0;height:340px;object-position:var(--p)}.txt{padding:32px 24px 44px}.two{grid-template-columns:minmax(0,1fr);gap:28px}.slant{height:300px}}</style><style>footer{text-align:center;padding:56px 24px 64px;max-width:640px;margin:0 auto}footer .sig{font-family: Sacramento, 'Segoe Script', cursive;font-size:52px;line-height:1;color:#2f4a2b;-webkit-text-stroke:.7px #2f4a2b;margin:26px 0 0}</style></head><body>
+<nav aria-label="Guide sections"><div><a href="#stay">The cabin</a><a href="#arrive">Check in</a><a href="#rules">House rules</a><a href="#tub">Hot tub</a><a href="#lake">Lake</a><a href="#dogs">Dogs</a><a href="#eat">Eat</a><a href="#play">Play</a><a href="#safety">Safety</a></div></nav>
+<header class="top"><img src="/images/og-the-o-g-exterior.webp" alt="The deck of The O.G. log cabin" style="object-position:50% 55%"><div class="wrap intro">
+<div><div class="brand"><img src="/images/guide/pine-dandy-logo.svg" alt="Pine and Dandy, Eagle River, WI"></div><p class="say">Make yourself<br>at home!</p><div style="background:#48693e;color:#fff;padding:18px 22px 20px"><h2 style="margin: 0px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">Wireless Internet</h2><p style="margin:8px 0 0;line-height:1.75">Network: <b>Everything Is</b><br>Password: <b style="user-select:all">Pine&amp;Dandy</b></p></div></div>
+<div><h1 style="margin: 28px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 38px; line-height: 1.12; color: #2f4a2b; text-wrap: balance">Paradise on Lake Arbutus</h1><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Welcome to our little slice of heaven! We are so thankful you chose to stay at our cozy cabin on Lake Arbutus. No matter the season, there is lots to do!</p><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Our lakefront log cabin is about 2,000 square feet, with an open loft bedroom plus 3 bedrooms and 2 bathrooms. It sleeps 8 comfortably.</p><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">There is a large wrap around deck with outdoor furniture and a grill, and an outdoor fire pit, all on a private lot surrounded by nature.</p><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Please don’t hesitate to contact us if you need anything at all!</p><p style="margin:18px 0 0"><b>4281 Red Pine Drive, Eagle River, WI 54521</b><br><a class="tel" href="tel:+17155447987">(715) 544-7987</a> (call or text)<br><a href="mailto:hello@thepineanddandy.com">hello@thepineanddandy.com</a></p></div></div></header>
+<main><section id="stay" class="split"><img src="/images/og-loft-primary.webp" alt="The loft bedroom under log beams" loading="lazy" style="--p:50% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">ABOUT OUR CABIN</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">Amenities &amp; activities</h2><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Fully stocked kitchen</li><li>Coffee</li><li>Pack n play</li><li>Grill</li><li>Hot tub</li><li>High-speed wifi</li><li>Free parking</li><li>Private, keyless entry</li><li>Dog friendly</li><li>10 minutes from downtown Eagle River</li></ul></div></section><section id="arrive" class="sand"><img class="slant" src="/images/og-the-o-g-log-living-room.webp" alt="The log living room and kitchen" loading="lazy"><div class="wrap two"><div class="card"><h2 style="margin: 0px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 30px; line-height: 1.12; color: #ffffff; text-wrap: balance">Check in &amp; out</h2><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Check in is 4pm</li><li>Check out is by 10am</li><li>Need some flexibility? Reach out and we will do our best.</li><li>We send your keypad code before you arrive.</li></ul></div><div><h2 style="margin: 0px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 30px; line-height: 1.12; color: #2f4a2b; text-wrap: balance">Directions</h2><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Take County Highway H to Red Pine Drive</li><li>Hang a right on Red Pine Drive</li><li>We are the last house on the street, with our Pine and Dandy sign out front</li><li>All-wheel drive is recommended in winter</li></ul><p style="margin:18px 0 0"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=4281+Red+Pine+Drive+Eagle+River+WI+54521">Open in Maps</a></p></div></div></section><section id="rules" class="split"><img src="/images/og-green-kitchen.webp" alt="The green kitchen with open shelves" loading="lazy" style="--p:35% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">OTHER RENTAL INFORMATION</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">House rules</h2><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Please help us love and care for this place so we can all enjoy it for years to come!</p><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Please respect our neighbors and be quiet after 9pm</li><li>No more than 8 people staying in the cabin</li><li><b>We are on a septic system. Please flush only toilet paper.</b></li><li>Clean the dishes and return them to the cabinets</li><li>Collect trash and put it in the bin at the end of the driveway</li><li>Use clear, blue bags for recycling and place them outside the trash bin</li><li>Return outdoor furniture to its original spot</li><li>Do <b>not</b> allow dogs on any furniture</li><li>Please clean up any pet waste</li></ul></div></section><section id="tub" class="split flip"><img src="/images/og-year-round-hot-tub.webp" alt="The hot tub under the deck" loading="lazy" style="--p:50% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">OTHER RENTAL INFORMATION</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">Hot tub rules</h2><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li><b>Everyone must shower before entering.</b> Very important, especially if you have been in the lake!</li><li>No lotions or body oils in the tub</li><li>Adult supervision required</li><li><b>NO GLASS</b></li><li>Do not pour beverages or liquids in the tub. No bubble bath or soap.</li><li>Use the navy blue beach towels. Do not bring white bath towels outside.</li><li>Maximum occupancy is 6 people</li><li>Replace the cover right after use, to keep the water hot and for the safety of younger guests</li><li>Do not splash water out of the tub. Jets must always remain covered.</li><li>No pets at any time</li></ul><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">If these rules are not followed, additional fees will be incurred for a service call from our local provider.</p><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">Health guidelines</h3><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Use at your own risk</li><li>Children under 5 are not allowed in the tub, for their health and safety</li><li>Maximum safe temperature is 104°</li><li>Do not use the spa if you are pregnant, have high blood pressure, or are under the influence of any substance, recreational or prescription, including alcohol</li></ul><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">By using the hot tub you agree not to hold the owner responsible for any injury suffered. Any damage to the hot tub will be paid in full by the person on the reservation.</p></div></section><section id="lake" class="split"><img src="/images/og-dock-on-lake-arbutus.webp" alt="The dock on Lake Arbutus" loading="lazy" style="--p:55% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">ABOUT OUR LAKE</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">On the water</h2><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Lake Arbutus is a 58 acre <b>NO WAKE</b> lake. We provide two kayaks, a paddle boat and a small row boat.</p><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">There is a swim platform too, but <b>please no diving</b>. The clean water and little sandy beach are perfect for families.</p><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">Fishing</h3><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Panfish and Largemouth Bass live here. Season dates vary by species and by where you are fishing.</p><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">ATV, UTV and snowmobiles</h3><p style="margin: 10px 0 0">We are very close to many recreation trails. For maps and more, see <a href="https://vilaswi.com/">Vilas County</a> and <a href="https://oneidacountywi.com/">Oneida County</a>. For snowmobile laws, see the <a href="https://dnr.wisconsin.gov/topic/Snowmobile">Wisconsin DNR</a>.</p></div></section><section id="dogs" class="split flip"><img src="/images/og-hammock.webp" alt="A hammock by the lake" loading="lazy" style="--p:40% 60%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">OTHER RENTAL INFORMATION</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">A note on dogs</h2><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">We LOVE dogs, and we want you to enjoy your vacation with the whole family, furry members included. Up to two dogs are allowed with prior approval, and an additional fee applies.</p><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">This may not be the place for your dog if they</h3><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Consider barking a favorite pastime</li><li>Chew things other than bones</li><li>Like to visit the neighbors unsupervised (there is no fenced-in yard)</li><li>Use the house as a bathroom</li></ul><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">While you are here</h3><ul style="margin: 10px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 5px"><li>Supervise your dogs when you are at the cabin, and crate them when you are not. One large crate is here for you.</li><li>Keep dogs off the furniture</li><li><b>Please pick up after your dogs.</b> It is not the responsibility of our cleaners.</li></ul><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">Out for the day?</h3><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Great Woof Lodge &amp; Doggie Daycare in Eagle River does daytime care: <a class="tel" href="tel:+17154794188">715-479-4188</a>.</p></div></section><section id="eat" class="split"><img src="/images/og-lakeside-firepit-with-adirondack-chairs.webp" alt="Red chairs around the lakeside fire pit" loading="lazy" style="--p:25% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">THINGS TO DO NEARBY</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">Come hungry</h2><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Call ahead for hours, since plenty of places change with the season.</p><div style="display: flex; flex-direction: column; gap: 5px; margin-top: 8px"><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Last Cast Bar &amp; Grill <span class="mi">1.3 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154792990">715-479-2990</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Honey Bear <span class="mi">3.7 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154799161">715-479-9161</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Club Denoyer <span class="mi">4.2 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154794120">715-479-4120</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Chef Rene’s <span class="mi">4.3 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154792000">715-479-2000</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>The Craftsman <span class="mi">6.4 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17153372071">715-337-2071</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Toad in the Hole <span class="mi">6.4 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17153372252">715-337-2252</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Eddie B’s White Spruce Inn <span class="mi">6.5 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154804000">715-480-4000</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Leif’s Cafe <span class="mi">7.1 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154792766">715-479-2766</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Tribute Brewing <span class="mi">7.3 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154802337">715-480-2337</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Bortolotti’s Cin Cin <span class="mi">7.4 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17158910775">715-891-0775</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Lucy’s Lunchbox <span class="mi">7.5 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17153372370">715-337-2370</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Kickback Grill <span class="mi">8.9 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17153372266">715-337-2266</a></span></div></div></div></section><section id="play" class="split flip"><img src="/images/og-lower-level-rec-room.webp" alt="The lower level rec room" loading="lazy" style="--p:50% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">THINGS TO DO NEARBY</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">Go play</h2><div style="display: flex; flex-direction: column; gap: 5px; margin-top: 8px"><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Wildwood Outdoor Adventures <span class="mi">4.7 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154773333">715-477-3333</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Northwoods Children’s Museum <span class="mi">6.1 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154794623">715-479-4623</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Eagle Falls Adventure Golf <span class="mi">7.0 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154770808">715-477-0808</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Eagle River Golf Course <span class="mi">7.3 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154792284">715-479-2284</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Northwoods Escape Room <span class="mi">7.7 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154770684">715-477-0684</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Kartway <span class="mi">8.1 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17156176779">715-617-6779</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Pirates Hideaway <span class="mi">8.9 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154796756">715-479-6756</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Boat Sport Marina <span class="mi">10.0 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154798000">715-479-8000</a></span></div><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Elmer’s Fun Park <span class="mi">10.7 mi</span></span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17154797311">715-479-7311</a></span></div></div><p style="margin: 14px 0 0; color: inherit; text-wrap: pretty">Shopping: the Wall Street shops in downtown Eagle River (6.5 mi).</p></div></section><section id="safety" class="split"><img src="/images/og-lake-arbutus.webp" alt="Lake Arbutus through the trees" loading="lazy" style="--p:60% 50%"><div class="txt"><p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: #dfeacb">IMPORTANT INFORMATION</p><h2 style="margin: 4px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.12; color: #ffffff; text-wrap: balance">Just in case</h2><div style="background:#fff;color:#2b3329;padding:14px 18px 16px;margin-top:14px"><p style="margin:0;font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900;font-size:25px;line-height:1.15;color:#a13d24">Emergency: call 911</p><p style="margin:6px 0 0">Tell them: <b>4281 Red Pine Drive, Eagle River</b></p></div><div style="display: flex; flex-direction: column; gap: 5px; margin-top: 8px"><div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span>Ethan &amp; Molly</span><span style="white-space: nowrap; font-weight: 500"><a class="tel" href="tel:+17155447987">715-544-7987</a></span></div></div><h3 style="margin: 24px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 25px; line-height: 1.12; color: #ffffff; text-wrap: balance">Nearest hospital</h3><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Aspirus Eagle River Hospital, <a class="tel" href="tel:+17154797411">715-479-7411</a><br>201 E Hospital Rd, Eagle River. The emergency room is open 24 hours.</p></div></section></main>
+<footer style="max-width:680px"><h2 style="margin: 0px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 32px; line-height: 1.12; color: #2f4a2b; text-wrap: balance">It’s here! Don’t pack it!</h2><ul class="pk" style="margin:18px 0 0;padding:0 0 0 20px"><li>Pack n play and sheets</li><li>Toilet paper</li><li>Paper towels</li><li>Soap, shampoo and shower gel</li><li>Hairdryer</li><li>Bath towels</li><li>Beach towels</li><li>Life vests for children</li><li>Beach toys for kids</li><li>Table games for the whole family</li><li>Extra blankets</li><li>Whole house water purifier</li><li>Roku smart TV</li><li>Marshall Bluetooth speaker</li></ul>
+<div style="margin-top:44px"><h2 style="margin: 0px 0 0; font-family: 'Elsie Swash Caps', 'Abril Fatface', Georgia, serif; font-weight: 900; font-size: 32px; line-height: 1.12; color: #2f4a2b; text-wrap: balance">We love the Northwoods!</h2><p style="margin: 10px 0 0; color: inherit; text-wrap: pretty">Thank you for being part of our dream of hosting up here. Positive reviews mean the world to us, so please brag about your awesome vacation! Tag us on <a href="https://www.instagram.com/pineanddandycabins">Instagram</a>, and book direct next time for discounted pricing.</p></div>
+<p style="margin:22px 0 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a class="btn" href="https://pine-and-dandy.printful.me/">Shop the merch</a><a class="btn" href="/guides/og-welcome-guide.pdf">Printable guide (PDF)</a></p><p class="sig">Ethan &amp; Molly</p></footer>
+</body></html>
